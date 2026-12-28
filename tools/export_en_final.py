@@ -15,7 +15,7 @@ Target (default): ../en_final next to the project folder. Contents:
 Left out: build outputs, IDE files, local.properties, old DB backups, private working files (see SKIP), and
 the duplicate OBB in obb/ (released_version/ has it). The hard-coded passwords of the old online services are
 blanked (SANITIZE) because the copy is published, and the Korean source data (source DBs, SQL, JSON content) is
-emptied (strip_translations).
+emptied (strip_translations). Of all databases only db/backend_no_tran.db is exported.
 """
 import os
 import re
@@ -72,13 +72,21 @@ dependencyResolutionManagement {
 rootProject.name = "Lola Speak"
 include ':app'
 include ':videocache'
+include ':shared'
 """
+
+
+# The only database that is published is db/backend_no_tran.db (fresh: no user progress, no translations). Every other
+# database (the sources and old versions hold translations) stays on the developer's machine.
+PUBLISHED_DB = "backend_no_tran.db"
 
 
 def project_files():
     out = subprocess.run(["git", "-C", ROOT, "ls-files", "-z", "-c", "-o", "--exclude-standard"],
                          capture_output=True, check=True).stdout.decode("utf-8")
-    for path in sorted(set(p for p in out.split("\0") if p)):
+    for path in sorted(set(p for p in out.split("\0") if p) ):
+        if re.search(r"\.db(-shm|-wal)?$", path) and os.path.basename(path) != PUBLISHED_DB:
+            continue
         if path in SKIP_EXACT or path.startswith(SKIP_PREFIX) or any(r.search(path) for r in SKIP_REGEX):
             continue
         if os.path.isfile(os.path.join(ROOT, path)):
@@ -115,10 +123,13 @@ def strip_translations(target):
     build_backend_db.py then gives an English-only DB."""
     sys.path.insert(0, os.path.join(ROOT, "tools", "database"))
     import strip_translations as st
-    for rel in ("db/backend.db", "db/words/backend.db", "db/words/backend_latest.db"):
-        path = os.path.join(target, rel)
-        if os.path.exists(path):
-            print("  %-34s %6d values emptied" % (rel, st.strip_db_file(path, quiet=True)))
+    for root, _, names in os.walk(target):                 # a published DB must not hold translations either
+        for name in names:
+            if name.endswith(".db"):
+                path = os.path.join(root, name)
+                n = st.strip_db_file(path, quiet=True)
+                if n:
+                    print("  %-34s %6d values emptied" % (os.path.relpath(path, target).replace("\\", "/"), n))
     for root, _, names in os.walk(os.path.join(target, "tools")):
         for name in names:
             path = os.path.join(root, name)
