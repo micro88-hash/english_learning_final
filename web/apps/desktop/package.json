@@ -1,0 +1,90 @@
+{
+  "name": "@lola/desktop",
+  "version": "1.0.0",
+  "private": true,
+  "main": "dist/main.js",
+  "description": "Lola Speak desktop application",
+  "author": "Lola Speak",
+  "scripts": {
+    "compile": "tsc -p electron",
+    "dev": "pnpm run compile && electron .",
+    "start": "pnpm run compile && electron .",
+    "build:dir": "pnpm run compile && electron-builder --win dir",
+    "build:win": "pnpm run compile && electron-builder --win nsis",
+    "typecheck": "tsc -p electron --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.7",
+    "electron": "39.8.10",
+    "electron-builder": "26.18.0",
+    "typescript": "5.9.3"
+  },
+  "build": {
+    "appId": "com.lolaspeak.desktop",
+    "productName": "Lola Speak",
+    "copyright": "Lola Speak",
+    "asar": true,
+    "electronDist": "node_modules/electron/dist",
+    "directories": {
+      "output": "release",
+      "buildResources": "resources"
+    },
+    "files": [
+      "dist/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "../web/dist",
+        "to": "web"
+      },
+      {
+        "from": "../../content-dist",
+        "to": "content"
+      }
+    ],
+    "electronLanguages": [
+      "en-US",
+      "ja",
+      "ru",
+      "zh-CN"
+    ],
+    "electronFuses": {
+      "runAsNode": false,
+      "enableNodeOptionsEnvironmentVariable": false,
+      "enableNodeCliInspectArguments": false,
+      "enableEmbeddedAsarIntegrityValidation": true,
+      "onlyLoadAppFromAsar": true,
+      "grantFileProtocolExtraPrivileges": false
+    },
+    "publish": null,
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "resources/icon.ico",
+      "artifactName": "Lola Speak Setup ${version}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "deleteAppDataOnUninstall": false,
+      "differentialPackage": false
+    },
+    "mac": {
+      "target": [
+        "dmg"
+      ],
+      "category": "public.app-category.education",
+      "extendInfo": {
+        "NSMicrophoneUsageDescription": "Lola Speak listens to you speak English."
+      }
+    },
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "category": "Education"
+    }
+  }
+}

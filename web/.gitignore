@@ -1,0 +1,10 @@
+node_modules/
+dist/
+release/
+content-dist/
+offline-packages/
+*.tsbuildinfo
+.vite/
+
+# written by packages/speech/scripts/vendor-sherpa.mjs
+packages/speech/vendor/

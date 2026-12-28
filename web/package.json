@@ -1,0 +1,20 @@
+{
+  "name": "lolaspeak-web",
+  "private": true,
+  "packageManager": "pnpm@12.4.2",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "content": "python ../tools/web/build_web_content.py",
+    "vendor": "node packages/speech/scripts/vendor-sherpa.mjs",
+    "dev": "pnpm --filter @lola/web dev",
+    "build": "pnpm --filter @lola/web build",
+    "preview": "pnpm --filter @lola/web preview",
+    "dev:desktop": "pnpm --filter @lola/desktop dev",
+    "build:desktop": "pnpm run build && pnpm --filter @lola/desktop build:win",
+    "typecheck": "pnpm -r --parallel --if-present typecheck",
+    "test": "node --test --experimental-strip-types --disable-warning=ExperimentalWarning tests/*.test.mjs",
+    "kotlin": "cd .. && gradlew --offline :shared:syncWeb"
+  }
+}

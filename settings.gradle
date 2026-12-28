@@ -1,0 +1,27 @@
+// OFFLINE BUILD: every plugin and library comes from offline/maven-repo (a Maven-layout folder in this
+// project); Gradle itself is gradle/wrapper/gradle-9.4.1-bin.zip. No internet is needed:
+//     gradlew --offline assembleRelease
+// To add a library, copy it into offline/maven-repo (group/path/artifact/version/artifact-version.pom|module|jar|aar).
+// The path is repeated on purpose: the pluginManagement block cannot see variables of this script.
+pluginManagement {
+    repositories {
+        maven {
+            name = 'offlineMaven'
+            url = uri(new File(settingsDir, 'offline/maven-repo'))
+        }
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        maven {
+            name = 'offlineMaven'
+            url = uri(new File(settingsDir, 'offline/maven-repo'))
+        }
+    }
+}
+
+rootProject.name = "Lola Speak"
+include ':app'
+include ':videocache'
+include ':shared'
