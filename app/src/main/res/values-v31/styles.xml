@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme.NoActionBar.AppWidgetContainer" parent="@android:style/Theme.DeviceDefault">
+        <item name="appWidgetRadius">20.0dp</item>
+    </style>
+</resources>

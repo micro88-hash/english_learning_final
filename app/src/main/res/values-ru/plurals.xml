@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="achievements.plural.streak.freezes">
+        <item quantity="one">+%s серия заморожена</item>
+        <item quantity="few">+%s серии заморожено</item>
+        <item quantity="many">+%s серий заморожено</item>
+        <item quantity="other">+%s серии заморожены</item>
+    </plurals>
+    <plurals name="common.plural.days">
+        <item quantity="one">%s день</item>
+        <item quantity="few">%s дня</item>
+        <item quantity="many">%s дней</item>
+        <item quantity="other">%s дней</item>
+    </plurals>
+    <plurals name="common.plural.days.left">
+        <item quantity="one">Остался %s день</item>
+        <item quantity="few">Осталось %s дня</item>
+        <item quantity="many">Осталось %s дней</item>
+        <item quantity="other">Осталось %s дней</item>
+    </plurals>
+    <plurals name="common.plural.days.without.digit.capitalized">
+        <item quantity="one">День</item>
+        <item quantity="few">Дня</item>
+        <item quantity="many">Дней</item>
+        <item quantity="other">Дня</item>
+    </plurals>
+    <plurals name="common.plural.hours.left">
+        <item quantity="one">Остался %s час</item>
+        <item quantity="few">Осталось %s часа</item>
+        <item quantity="many">Осталось %s часов</item>
+        <item quantity="other">Осталось %s часов</item>
+    </plurals>
+    <plurals name="common.plural.lessons">
+        <item quantity="one">%s урок</item>
+        <item quantity="few">%s урока</item>
+        <item quantity="many">%s уроков</item>
+        <item quantity="other">%s урока</item>
+    </plurals>
+    <plurals name="common.plural.minutes">
+        <item quantity="one">%s минута</item>
+        <item quantity="few">%s минуты</item>
+        <item quantity="many">%s минут</item>
+        <item quantity="other">%s минут</item>
+    </plurals>
+    <plurals name="common.plural.minutes.left">
+        <item quantity="one">Осталась %s минута</item>
+        <item quantity="few">Осталось %s минуты</item>
+        <item quantity="many">Осталось %s минут</item>
+        <item quantity="other">Осталось %s минут</item>
+    </plurals>
+    <plurals name="common.plural.minutes.of.speaking.without.digits">
+        <item quantity="one">минута речи</item>
+        <item quantity="few">минуты речи</item>
+        <item quantity="many">минут речи</item>
+        <item quantity="other">минуты речи</item>
+    </plurals>
+    <plurals name="common.plural.new.phrases.without.digits">
+        <item quantity="one">новая фраза</item>
+        <item quantity="few">новые фразы</item>
+        <item quantity="many">новых фраз</item>
+        <item quantity="other">новых фраз</item>
+    </plurals>
+    <plurals name="common.plural.new.words.without.digits">
+        <item quantity="one">новое слово</item>
+        <item quantity="few">новых слова</item>
+        <item quantity="many">новых слов</item>
+        <item quantity="other">новых слова</item>
+    </plurals>
+    <plurals name="common.plural.phrases">
+        <item quantity="one">%s фраза</item>
+        <item quantity="few">%s фразы</item>
+        <item quantity="many">%s фраз</item>
+        <item quantity="other">%s фраз</item>
+    </plurals>
+    <plurals name="common.plural.seconds.without.digits">
+        <item quantity="one">секунда</item>
+        <item quantity="few">секунды</item>
+        <item quantity="many">секунд</item>
+        <item quantity="other">секунд</item>
+    </plurals>
+    <plurals name="common.plural.unique.words">
+        <item quantity="one">%s уникальное слово</item>
+        <item quantity="few">%s уникальных слова</item>
+        <item quantity="many">%s уникальных слов</item>
+        <item quantity="other">%s уникальных слов</item>
+    </plurals>
+    <plurals name="common.plural.words">
+        <item quantity="one">%s слово</item>
+        <item quantity="few">%s слова</item>
+        <item quantity="many">%s слов</item>
+        <item quantity="other">%s слов</item>
+    </plurals>
+    <plurals name="common.plural.words.learned">
+        <item quantity="one">%s слово выучено</item>
+        <item quantity="few">%s слова выучено</item>
+        <item quantity="many">%s слов выучено</item>
+        <item quantity="other">%s слова выучено</item>
+    </plurals>
+    <plurals name="episode.reward.oscar.success.higlighted">
+        <item quantity="one">%1$d/%2$d эпизод</item>
+        <item quantity="few">%1$d/%2$d эпизода</item>
+        <item quantity="many">%1$d/%2$d эпизодов</item>
+        <item quantity="other">%1$d/%2$d эпизодов</item>
+    </plurals>
+    <plurals name="practice.goal.minutes">
+        <item quantity="one">%d минут в день</item>
+        <item quantity="few">%d минут в день</item>
+        <item quantity="many">%d минут в день</item>
+        <item quantity="other">%d минут в день</item>
+    </plurals>
+    <plurals name="screen.courses.row.episodes">
+        <item quantity="one">эпизода</item>
+        <item quantity="few">эпизодов</item>
+        <item quantity="many">эпизодов</item>
+        <item quantity="other">эпизодов</item>
+    </plurals>
+</resources>

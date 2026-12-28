@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme.NoActionBar" parent="@style/Theme.AppCompat.Light.DarkActionBar">
+        <item name="android:textColorPrimary">@color/text_label01</item>
+        <item name="android:textColorSecondary">@color/interface_int04</item>
+        <item name="android:windowBackground">@color/bg_ui04</item>
+        <item name="android:windowContentTransitions">true</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    <style name="AppTheme.NoActionBar.AppWidgetContainer" parent="@style/AppTheme.NoActionBar">
+        <item name="appWidgetRadius">20.0dp</item>
+    </style>
+
+    <style name="BottomSheetDialogRoundedShape">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeBottomLeft">0.0dp</item>
+        <item name="cornerSizeBottomRight">0.0dp</item>
+        <item name="cornerSizeTopLeft">24.0dp</item>
+        <item name="cornerSizeTopRight">24.0dp</item>
+    </style>
+    <style name="BottomSheetDialogTheme" parent="@style/ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="android:fitsSystemWindows">false</item>
+        <item name="android:windowSoftInputMode">adjustNothing</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="bottomSheetDragHandleStyle">@style/BottomSheetDragHandleStyle</item>
+        <item name="bottomSheetStyle">@style/BottomSheetStyle</item>
+        <item name="colorAccent">@color/text_label03</item>
+    </style>
+    <style name="BottomSheetDragHandleStyle" parent="@style/Widget.Material3.BottomSheet.DragHandle">
+        <item name="srcCompat">@drawable/bottom_sheet_drag_handler</item>
+        <item name="tint">@color/text_label03</item>
+    </style>
+    <style name="BottomSheetShapeAppearance" parent="@style/ShapeAppearance.Material3.LargeComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">24.0dp</item>
+    </style>
+    <style name="BottomSheetStyle" parent="@style/Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">#010e17</item>
+        <item name="shapeAppearance">@style/BottomSheetShapeAppearance</item>
+    </style>
+    <style name="CardView" parent="@style/Base.CardView">
+        <item name="cardBackgroundColor">?android:colorBackgroundFloating</item>
+    </style>
+    <style name="CardView.Dark" parent="@style/CardView">
+        <item name="cardBackgroundColor">@color/cardview_dark_background</item>
+    </style>
+    <style name="CardView.Light" parent="@style/CardView">
+        <item name="cardBackgroundColor">@color/cardview_light_background</item>
+    </style>
+    <style name="ChatHintTopRoundedCorners">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeBottomLeft">0.0dp</item>
+        <item name="cornerSizeBottomRight">0.0dp</item>
+        <item name="cornerSizeTopLeft">16.0dp</item>
+        <item name="cornerSizeTopRight">16.0dp</item>
+    </style>
+    <style name="ChatTopicImageRoundedCorners">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeBottomLeft">23.0dp</item>
+        <item name="cornerSizeBottomRight">0.0dp</item>
+        <item name="cornerSizeTopLeft">23.0dp</item>
+        <item name="cornerSizeTopRight">0.0dp</item>
+    </style>
+    <style name="ChatWatchVideoCoverCorners">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeBottomLeft">0.0dp</item>
+        <item name="cornerSizeBottomRight">17.0dp</item>
+        <item name="cornerSizeTopLeft">16.0dp</item>
+        <item name="cornerSizeTopRight">16.0dp</item>
+    </style>
+    <style name="Dialog" parent="@style/Theme.AppCompat.Dialog">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:background">@color/bg_ui02</item>
+        <item name="dialogCornerRadius">12.0dp</item>
+    </style>
+    <style name="EmojiPickerViewStyle" parent="@style/AppTheme.NoActionBar">
+        <item name="android:textColorPrimary">@color/text_label04</item>
+        <item name="colorAccent">@color/text_label04</item>
+        <item name="colorControlNormal">@color/text_label03</item>
+    </style>
+    <style name="FirstLaunchTimePicker">
+        <item name="android:textSize">20.0dp</item>
+        <item name="android:textColor">@color/text_label01</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textFontWeight">400</item>
+    </style>
+    <style name="FullscreenDialogBlack" parent="@style/AppTheme.NoActionBar">
+        <item name="android:windowBackground">@color/bg_ui04</item>
+        <item name="android:fitsSystemWindows">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+    <style name="GrammarDetailsHeaderTextGradientRoundedCorners">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeBottomLeft">0.0dp</item>
+        <item name="cornerSizeBottomRight">23.0dp</item>
+        <item name="cornerSizeTopLeft">0.0dp</item>
+        <item name="cornerSizeTopRight">23.0dp</item>
+    </style>
+    <style name="ImageRoundedCorners14">
+        <item name="cornerSize">14.0dp</item>
+    </style>
+    <style name="ImageRoundedCorners16">
+        <item name="cornerSize">16.0dp</item>
+    </style>
+    <style name="ImageRoundedCorners20">
+        <item name="cornerSize">20.0dp</item>
+    </style>
+    <style name="ImageRoundedCorners24">
+        <item name="cornerSize">24.0dp</item>
+    </style>
+    <style name="ImageRoundedCorners3">
+        <item name="cornerSize">3.0dp</item>
+    </style>
+    <style name="ImageRoundedCorners30">
+        <item name="cornerSize">30.0dp</item>
+    </style>
+    <style name="ImageRoundedCorners32">
+        <item name="cornerSize">32.0dp</item>
+    </style>
+    <style name="ImageRoundedCorners4">
+        <item name="cornerSize">4.0dp</item>
+    </style>
+    <style name="ImageRoundedCorners8">
+        <item name="cornerSize">8.0dp</item>
+    </style>
+    <style name="InnerNotificationBanner">
+        <item name="android:windowEnterAnimation">@anim/slide_in_top</item>
+        <item name="android:windowExitAnimation">@anim/slide_out_top</item>
+    </style>
+    <style name="MessengerButton">
+        <item name="android:clickable">true</item>
+    </style>
+    <style name="MessengerButton.Blue" parent="@style/MessengerButton">
+        <item name="android:background">@drawable/messenger_button_blue_bg_selector</item>
+    </style>
+    <style name="MessengerButton.Blue.Large" parent="@style/MessengerButton.Blue">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">44.0dp</item>
+        <item name="android:layout_marginLeft">16.0dp</item>
+        <item name="android:layout_marginRight">16.0dp</item>
+    </style>
+    <style name="MessengerButton.Blue.Small" parent="@style/MessengerButton.Blue">
+        <item name="android:layout_width">158.0dp</item>
+        <item name="android:layout_height">36.0dp</item>
+    </style>
+    <style name="MessengerButton.White" parent="@style/MessengerButton">
+        <item name="android:background">@drawable/messenger_button_white_bg_selector</item>
+    </style>
+    <style name="MessengerButton.White.Large" parent="@style/MessengerButton.White">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">44.0dp</item>
+        <item name="android:layout_marginLeft">16.0dp</item>
+        <item name="android:layout_marginRight">16.0dp</item>
+    </style>
+    <style name="MessengerButton.White.Small" parent="@style/MessengerButton.White">
+        <item name="android:layout_width">158.0dp</item>
+        <item name="android:layout_height">36.0dp</item>
+    </style>
+    <style name="MessengerButtonText">
+        <item name="android:textSize">14.0sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:drawablePadding">4.0dp</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+    <style name="MessengerButtonText.Blue" parent="@style/MessengerButtonText">
+        <item name="android:textColor">#ffffff</item>
+    </style>
+    <style name="MessengerButtonText.Blue.Large" parent="@style/MessengerButtonText.Blue">
+        <item name="android:drawableLeft">@null</item>
+    </style>
+    <style name="MessengerButtonText.Blue.Small" parent="@style/MessengerButtonText.Blue">
+        <item name="android:drawableLeft">@null</item>
+    </style>
+    <style name="MessengerButtonText.White" parent="@style/MessengerButtonText">
+        <item name="android:textColor">#0084ff</item>
+    </style>
+    <style name="MessengerButtonText.White.Large" parent="@style/MessengerButtonText.White">
+        <item name="android:drawableLeft">@null</item>
+    </style>
+    <style name="MessengerButtonText.White.Small" parent="@style/MessengerButtonText.White">
+        <item name="android:drawableLeft">@null</item>
+    </style>
+    <style name="PaywallLongOfferLabelRoundedCorner">
+        <item name="cornerSize">8.0dp</item>
+    </style>
+    <style name="PaywallOptionItemRoundedCorner">
+        <item name="cornerSize">16.0dp</item>
+    </style>
+    <style name="PermissionXDefaultDialog" parent="@style/Theme.AppCompat.DayNight.Dialog.Alert">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:backgroundDimEnabled">true</item>
+    </style>
+    <style name="PhraseListRoundedShape">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeBottomLeft">0.0dp</item>
+        <item name="cornerSizeBottomRight">0.0dp</item>
+        <item name="cornerSizeTopLeft">24.0dp</item>
+        <item name="cornerSizeTopRight">24.0dp</item>
+    </style>
+    <style name="PrimaryButtonStyle" parent="@style/button01">
+        <item name="android:textColor">@color/primary_button_text</item>
+        <item name="android:shadowRadius">0.0</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+    <style name="ProxyAmazonBillingActivityTheme" parent="@android:style/Theme.Translucent.NoTitleBar">
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+    <style name="ScalingAmplitudeContainerTopRoundedShape">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeBottomLeft">0.0dp</item>
+        <item name="cornerSizeBottomRight">0.0dp</item>
+        <item name="cornerSizeTopLeft">32.0dp</item>
+        <item name="cornerSizeTopRight">32.0dp</item>
+    </style>
+    <style name="SecondaryButtonStyle" parent="@style/button01">
+        <item name="android:textColor">@color/secondary_button_text</item>
+        <item name="android:shadowRadius">0.0</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+    <style name="SettingAlertDialog" parent="@style/AppTheme.NoActionBar">
+        <item name="android:windowBackground">@drawable/background_practice_setting</item>
+        <item name="android:fitsSystemWindows">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+    <style name="ShareImageRoundedCorners12">
+        <item name="cornerSize">12.0dp</item>
+    </style>
+    <style name="ShareImageRoundedCorners16">
+        <item name="cornerSize">16.0dp</item>
+    </style>
+    <style name="SpeakHeaderRoundedShape">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeBottomLeft">40.0dp</item>
+        <item name="cornerSizeBottomRight">40.0dp</item>
+        <item name="cornerSizeTopLeft">0.0dp</item>
+        <item name="cornerSizeTopRight">0.0dp</item>
+    </style>
+    <style name="SubtitlesStyle">
+        <item name="android:textSize">20.0dp</item>
+        <item name="android:textColor">@color/m_subtitles_black</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textAlignment">center</item>
+        <item name="android:letterSpacing">0.01</item>
+    </style>
+    <style name="SubtitlesTranslationsStyle">
+        <item name="android:textSize">18.0dp</item>
+        <item name="android:textColor">@color/m_white_08</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textAlignment">center</item>
+        <item name="android:letterSpacing">-0.03</item>
+    </style>
+    <style name="SwitchCompact">
+        <item name="android:colorForeground">@color/text_label01</item>
+        <item name="colorControlActivated">@color/interface_int01</item>
+        <item name="colorSwitchThumbNormal">@color/text_label01</item>
+    </style>
+
+    <style name="Theme.PlayCore.Transparent" parent="@android:style/Theme">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+    <style name="Theme.Transparent" parent="@style/AppTheme.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+
+    <style name="UserLoginBottomSheetDialogTheme" parent="@style/BottomSheetDialogTheme">
+        <item name="bottomSheetStyle">@style/UserLoginBottomSheetStyle</item>
+    </style>
+    <style name="UserLoginBottomSheetStyle" parent="@style/BottomSheetStyle">
+        <item name="backgroundTint">#ff0f393f</item>
+    </style>
+
+    <style name="Widget.Support.CoordinatorLayout" parent="@android:style/Widget">
+        <item name="statusBarBackground">#000000</item>
+    </style>
+    <style name="body01">
+        <item name="android:textSize">16.0dp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textAlignment">center</item>
+        <item name="android:lineHeight">24.0dp</item>
+        <item name="android:textFontWeight">400</item>
+    </style>
+    <style name="body02">
+        <item name="android:textSize">14.0dp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textAlignment">center</item>
+        <item name="android:lineHeight">20.0dp</item>
+        <item name="android:textFontWeight">400</item>
+    </style>
+    <style name="body03">
+        <item name="android:textSize">20.0dp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textAlignment">center</item>
+        <item name="android:lineHeight">28.0dp</item>
+        <item name="android:textFontWeight">400</item>
+    </style>
+    <style name="button01">
+        <item name="android:textSize">16.0dp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textAlignment">center</item>
+        <item name="android:lineHeight">20.0dp</item>
+        <item name="android:textFontWeight">600</item>
+    </style>
+    <style name="caption01">
+        <item name="android:textSize">12.0dp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textAlignment">center</item>
+        <item name="android:lineHeight">16.0dp</item>
+        <item name="android:textFontWeight">400</item>
+    </style>
+    <style name="caption02">
+        <item name="android:textSize">10.0dp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:lineHeight">12.0dp</item>
+        <item name="android:textFontWeight">400</item>
+    </style>
+    <style name="display01">
+        <item name="android:textSize">40.0dp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textAlignment">center</item>
+        <item name="android:lineHeight">48.0dp</item>
+        <item name="android:textFontWeight">700</item>
+    </style>
+    <style name="display02">
+        <item name="android:textSize">32.0dp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textAlignment">center</item>
+        <item name="android:lineHeight">40.0dp</item>
+        <item name="android:textFontWeight">700</item>
+    </style>
+    <style name="heading01">
+        <item name="android:textSize">24.0dp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textAlignment">center</item>
+        <item name="android:lineHeight">32.0dp</item>
+        <item name="android:textFontWeight">600</item>
+    </style>
+    <style name="heading02">
+        <item name="android:textSize">20.0dp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textAlignment">center</item>
+        <item name="android:lineHeight">28.0dp</item>
+        <item name="android:textFontWeight">600</item>
+    </style>
+    <style name="heading03">
+        <item name="android:textSize">16.0dp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textAlignment">center</item>
+        <item name="android:lineHeight">20.0dp</item>
+        <item name="android:textFontWeight">600</item>
+    </style>
+    <style name="heading06">
+        <item name="android:textSize">28.0dp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textAlignment">center</item>
+        <item name="android:lineHeight">38.0dp</item>
+        <item name="android:textFontWeight">600</item>
+    </style>
+    <style name="tooltip_bubble_text">
+        <item name="android:textSize">12.0sp</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:gravity">left</item>
+        <item name="android:shadowColor">#40000000</item>
+        <item name="android:shadowDy">-1.0</item>
+        <item name="android:shadowRadius">0.25</item>
+    </style>
+</resources>
