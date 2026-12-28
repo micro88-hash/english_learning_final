@@ -8,8 +8,11 @@ This repository holds:
 - `app_image_data/`: every picture the app shows. People in photos are drawn as simple flat avatars. The folder layout
   is in [app_image_data/README.md](app_image_data/README.md). The same pictures are in the release as one download,
   `app_image_data.zip`.
+- The source code: `app/` (Android app), `shared/` and `web/` (web and PC version), `videocache/`, `tools/` (content
+  pipelines), `db/` (content databases without translations: `backend.db`, and `backend_no_tran.db`, the one the app
+  ships), and the Gradle build files. The project overview is in [docs/PROJECT_README.md](docs/PROJECT_README.md).
 - `docs/AI_CHAT_CONTENT.md`: how to add or change the AI chat templates and questions.
-- **Releases**: the complete project as one ZIP split into parts of 50 MB or less. It contains the source code, every
+- **Releases**: the complete project (it adds the content pack `obb/`, the offline Maven mirror and the signed APKs) as one ZIP split into parts of 50 MB or less. It contains the source code, every
   Gradle plugin and library, the Gradle distribution, the content pack (OBB) and signed APKs.
 
 **➡ Download:** [Releases](../../releases/latest)
