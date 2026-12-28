@@ -1,0 +1,14 @@
+package com.lolaspeak.lolaspeak.networking.model.main
+
+import com.google.gson.annotations.SerializedName
+import com.lolaspeak.lolaspeak.networking.model.languages.UsersLanguage
+
+data class HealthCheckResponse(
+    @SerializedName("is_language_set")
+    val isLanguageSet: Boolean,
+    val languages: List<UsersLanguage>,
+    @SerializedName("onboarding_finished")
+    val onboardingFinished: Boolean,
+    @SerializedName("subscription_source")
+    val subscriptionSource: String?
+)
