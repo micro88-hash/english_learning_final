@@ -6,7 +6,8 @@ recognition, text-to-speech, pronunciation scoring and the AI conversation tutor
 This repository holds:
 
 - `app_image_data/`: every picture the app shows. People in photos are drawn as simple flat avatars. The folder layout
-  is in [app_image_data/README.md](app_image_data/README.md).
+  is in [app_image_data/README.md](app_image_data/README.md). The same pictures are in the release as one download,
+  `app_image_data.zip`.
 - `docs/AI_CHAT_CONTENT.md`: how to add or change the AI chat templates and questions.
 - **Releases**: the complete project as one ZIP split into parts of 50 MB or less. It contains the source code, every
   Gradle plugin and library, the Gradle distribution, the content pack (OBB) and signed APKs.
